@@ -1,0 +1,8 @@
+{
+  "sites": {
+    "demo-site": {
+      "url": "https://admin.websupport.sk/sk/assignment/123456/shell/select",
+      "remoteRoot": "~/example.com/apps/demo-site"
+    }
+  }
+}

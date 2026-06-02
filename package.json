@@ -1,0 +1,20 @@
+{
+  "name": "@samochreno/ws-shell",
+  "version": "0.1.0",
+  "description": "CLI for activating Websupport Shell and using SSH, SCP, and rsync from a local terminal.",
+  "bin": {
+    "ws-shell": "bin/ws-shell.cjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {}
+}
