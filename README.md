@@ -32,7 +32,7 @@ Credentials are never stored in config.
 ws-shell login
 ```
 
-The command prompts for Websupport credentials and saves only browser session state in `~/.config/ws-shell/storage-state.json`.
+The command opens Chrome for an interactive Websupport login, including CAPTCHA or MFA, and saves only browser session state in `~/.config/ws-shell/storage-state.json`. Run it again when the saved session expires.
 
 ## SSH
 
