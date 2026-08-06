@@ -2,6 +2,8 @@
 
 CLI for activating Websupport Shell and using `ssh`, `scp`, and `rsync` from a local terminal.
 
+Requires Google Chrome. `ws-shell` uses the installed browser in an isolated session and does not download a separate Chromium build.
+
 ## Install
 
 ```sh
