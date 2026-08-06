@@ -1,6 +1,6 @@
 {
   "name": "@samochreno/ws-shell",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "CLI for activating Websupport Shell and using SSH, SCP, and rsync from a local terminal.",
   "bin": {
     "ws-shell": "bin/ws-shell.cjs"
